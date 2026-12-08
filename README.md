@@ -1,6 +1,3 @@
-### Parser (`README.md`)
-
-```markdown
 # Welcome to Parser50 👋
 
 The **Parser** project is a natural language processing challenge from Harvard's **CS50's Introduction to Artificial Intelligence with Python** that analyzes English sentence structure using context-free grammars (CFGs) and `nltk`. Given an input sentence, the program normalizes tokens, constructs valid syntax parse trees (`nltk.Tree`), and extracts top-level noun phrase chunks (`NP`). It bridges rule-based formal grammar definitions with practical tree traversal for syntactic chunk extraction.
